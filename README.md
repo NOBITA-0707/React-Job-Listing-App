@@ -1,16 +1,54 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# React Job Listing App
 
-Currently, two official plugins are available:
+A responsive Job Listing application built using React.js and CSS.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Dynamic job cards using JavaScript array mapping
+- Company logos and job details
+- Job type and experience-level badges
+- Bookmark icon
+- Apply Now button
+- Reusable React components
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React.js
+- JavaScript
+- CSS
+- Vite
+- Lucide React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation
+
+1. Clone the repository:
+
+   git clone https://github.com/NOBITA-0707/React-Job-Listing-App.git
+
+2. Navigate to the project:
+
+   cd React-Job-Listing-App
+
+3. Install dependencies:
+
+   npm install
+
+4. Start the development server:
+
+   npm run dev
+
+## Project Structure
+
+src/
+- App.jsx
+- Card.jsx
+- data.js
+- App.css
+- index.css
+
+## Author
+
+Atul Kumar
+
+GitHub: https://github.com/NOBITA-0707
